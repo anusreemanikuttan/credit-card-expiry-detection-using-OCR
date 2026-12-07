@@ -1,0 +1,15 @@
+# Python dependencies
+streamlit
+opencv-python
+pytesseract
+numpy
+Pillow
+
+# IMPORTANT:
+---
+Tesseract OCR is an external application, not a Python package.
+Install it separately before running this project.
+
+Windows: https://github.com/UB-Mannheim/tesseract/wiki
+Linux: sudo apt install tesseract-ocr
+macOS: brew install tesseract
